@@ -3,6 +3,8 @@
 import numpy as np
 import matplotlib.pyplot as plt
 
+#parte 1
+
 #pedir datos
 
 vo = float(input("Ingrese velocidad inicial(V0) en m/s: "))
