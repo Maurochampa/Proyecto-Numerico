@@ -9,23 +9,26 @@ rango = (vo**2)*np.sin(2*rad)/g #hasta donde llega la grafica en el eje x
 x = np.linspace(0, rango, 500) #creamos 500 valores de x entre 0 y rango
 y = x*(np.tan(rad)-((g*x)/(2*(vo*np.cos(rad))**2))) #calcula y con respecto a x: y(x)
 #1.b
-dt = 0.001
-xe = 0
-ye = 0
-vx = vo*np.cos(rad)
-vy = vo*np.sin(rad)
-listax = [xe]
-listay = [ye]
+dt = 0.001 #intervalo de tiempo tomado en cuenta
+xe = 0 # posicion inicial en x
+ye = 0 # posicion inicial en y
+vx = vo*np.cos(rad) #velocidad inicial en x, constante durante todo el recorrido ax=0
+vy = vo*np.sin(rad) #velocidad inicial en y
+listax = []
+listay = [] 
 while ye >= 0:
-    xev = xe
-    yev = ye
-    vyv = vy
-    vy = vyv - g*dt
-    xe = xev + vx*dt
-    ye = yev + vy*dt
     listax.append(xe)
     listay.append(ye)
+    xe = xe + vx*dt #nueva posicion en x por intervalo dt
+    ye = ye + vy*dt #nueva posicion en y por intervalo dt
+    vy = vy - g*dt #nueva velocidad correspondiente a el nuevo y para calcular el proximo y
+    
 
 plt.plot(x, y)
 plt.plot(listax, listay)
+plt.xlabel("Distancia (m)")
+plt.ylabel("Altura (m)")
+plt.title("Trayectoria del proyectil")
+plt.grid()  
+plt.plot()
 plt.show()
