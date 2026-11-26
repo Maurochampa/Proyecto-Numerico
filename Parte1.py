@@ -40,6 +40,7 @@ graficarEuler(0.001) #intervalo de tiempo tomado en cuenta (dt)
 graficarEuler(0.2)
 
 #armar la grafica
+
 plt.xlabel("Distancia (m)")
 plt.ylabel("Altura (m)")
 plt.title("Trayectoria del proyectil")

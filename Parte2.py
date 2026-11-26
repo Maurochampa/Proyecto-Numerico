@@ -35,6 +35,7 @@ graficarEulerFriccion(0.001, 1.2,0.4, 11, "pelota tipica")
 graficarEulerFriccion(0.001, 1.2,0.03, 1, "piedra esferica")
 
 #armar la grafica
+
 plt.xlabel("Distancia (m)")
 plt.ylabel("Altura (m)")
 plt.title("Trayectoria del proyectil")
